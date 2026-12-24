@@ -1,0 +1,26 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# COCO dataset
+Dataset/
+
+# Model checkpoints
+Model_Checkpoints/*.pth
+Model_Checkpoints/*.pt
+
+# Training outputs
+Training_Outputs/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+.DS_Store
+
+# Standalone Page 6 reference code
+Notebooks/page6_model_comparison.py
